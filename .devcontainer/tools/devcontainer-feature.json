@@ -1,0 +1,9 @@
+{
+  "id": "tools",
+  "version": "1.0.0",
+  "name": "Tools",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils",
+    "ghcr.io/devcontainers/features/node:2"
+  ]
+}

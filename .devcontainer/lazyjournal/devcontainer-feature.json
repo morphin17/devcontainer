@@ -1,0 +1,8 @@
+{
+  "id": "lazyjournal",
+  "version": "1.0.0",
+  "name": "lazyjournal",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}
