@@ -35,7 +35,8 @@
     }
   },
   "containerEnv": {
-    "DCBRIDGE_AUTH_TOKEN": "${localEnv:DCBRIDGE_AUTH_TOKEN}"
+    "DCBRIDGE_AUTH_TOKEN": "${localEnv:DCBRIDGE_AUTH_TOKEN}",
+    "BROWSER": "dbr-open"
   },
   "remoteEnv": {
     "LANG": "en_US.UTF-8"
